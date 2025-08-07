@@ -1,0 +1,32 @@
+.cart-widget {
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cart-icon {
+  color: #ecf0f1;
+  font-size: 1.8rem;
+  transition: all 0.3s ease;
+}
+
+.cart-widget:hover .cart-icon {
+  color: #f39c12;
+  transform: scale(1.1);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #e74c3c !important;
+  font-size: 0.7rem;
+  padding: 3px 6px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.cart-widget:hover .cart-badge {
+  transform: scale(1.1);
+  background-color: #c0392b !important;
+}

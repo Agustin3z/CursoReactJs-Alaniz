@@ -1,0 +1,48 @@
+.navbar-custom {
+  background-color: #2c3e50;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 15px 0;
+}
+
+.navbar-brand-custom {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #ecf0f1 !important;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand-custom:hover {
+  color: #f39c12 !important;
+  transform: scale(1.05);
+}
+
+.nav-link-custom {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+  color: #ecf0f1 !important;
+  margin: 0 10px;
+  padding: 8px 15px !important;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.nav-link-custom:hover {
+  color: #f39c12 !important;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.cart-widget-container {
+  position: relative;
+  margin-left: 20px;
+}
+
+@media (max-width: 992px) {
+  .navbar-custom {
+    padding: 10px 0;
+  }
+  
+  .nav-link-custom {
+    margin: 5px 0;
+  }
+}
